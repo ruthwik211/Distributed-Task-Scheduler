@@ -1,0 +1,808 @@
+{
+  "measuredDates": [
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "environment": {
+    "cpu": "Intel(R) Core(TM) i5-10500H CPU @ 2.50GHz",
+    "logicalCpus": 12,
+    "totalMemoryBytes": 16989089792,
+    "os": "Windows 11 Home Single Language",
+    "node": "v26.14.0",
+    "java": "21.0.13.1",
+    "boot": "3.5.15",
+    "postgres": "17.12",
+    "durability": {
+      "fsync": "on",
+      "synchronous_commit": "on"
+    },
+    "workerTopology": "independent local JVMs"
+  },
+  "verification": {
+    "date": "2026-12-15",
+    "command": "scripts/verify-final.ps1",
+    "native": {
+      "tests": 30,
+      "passed": 23,
+      "skipped": 7,
+      "failures": 0,
+      "errors": 0
+    },
+    "suites": [
+      {
+        "suite": "com.ruthwik.common.CanonicalJsonTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.746
+      },
+      {
+        "suite": "com.ruthwik.scheduler.config.ConfigurationTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.095
+      },
+      {
+        "suite": "com.ruthwik.scheduler.delivery.RetryPolicyTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.034
+      },
+      {
+        "suite": "com.ruthwik.scheduler.ExistingDatabaseTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 11.812
+      },
+      {
+        "suite": "com.ruthwik.scheduler.PostgresIntegrationTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 6,
+        "seconds": 0.002
+      },
+      {
+        "suite": "com.ruthwik.scheduler.worker.GracefulDrainTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.629
+      },
+      {
+        "suite": "com.ruthwik.scheduler.worker.LateClaimShutdownTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 3.123
+      },
+      {
+        "suite": "com.ruthwik.scheduler.worker.WorkerLifecycleTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.28
+      },
+      {
+        "suite": "com.ruthwik.receiver.BenchmarkConfigurationTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds": 0.517
+      },
+      {
+        "suite": "com.ruthwik.receiver.ReceiverIntegrationTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "seconds": 0.013
+      }
+    ],
+    "priorContainerRun": {
+      "date": "2026-12-11",
+      "passed": 7,
+      "failures": 0,
+      "errors": 0,
+      "note": "Separate earlier run; not rerun by the final native verification."
+    }
+  },
+  "horizontal": [
+    {
+      "runId": "final-1797007755898-horizontal-1-1-8",
+      "workers": 1,
+      "capacity": 8,
+      "repetition": 1,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 104.684344,
+      "successfulTasksPerSecond": 95.52526784711954
+    },
+    {
+      "runId": "final-1797007755898-horizontal-1-2-8",
+      "workers": 2,
+      "capacity": 8,
+      "repetition": 1,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 55.251,
+      "successfulTasksPerSecond": 180.99219923621294
+    },
+    {
+      "runId": "final-1797007755898-horizontal-1-3-8",
+      "workers": 3,
+      "capacity": 8,
+      "repetition": 1,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 38.473621,
+      "successfulTasksPerSecond": 259.9183476907463
+    },
+    {
+      "runId": "final-1797007755898-horizontal-1-5-8",
+      "workers": 5,
+      "capacity": 8,
+      "repetition": 1,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 24.640277,
+      "successfulTasksPerSecond": 405.8395934428821
+    },
+    {
+      "runId": "final-1797007755898-horizontal-2-1-8",
+      "workers": 1,
+      "capacity": 8,
+      "repetition": 2,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 103.311149,
+      "successfulTasksPerSecond": 96.79497418037622
+    },
+    {
+      "runId": "final-1797007755898-horizontal-2-2-8",
+      "workers": 2,
+      "capacity": 8,
+      "repetition": 2,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 53.065388,
+      "successfulTasksPerSecond": 188.44675176972228
+    },
+    {
+      "runId": "final-1797098244941-horizontal-2-3-8",
+      "workers": 3,
+      "capacity": 8,
+      "repetition": 2,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 45.55564,
+      "successfulTasksPerSecond": 219.5117882220511
+    },
+    {
+      "runId": "final-1797098244941-horizontal-2-5-8",
+      "workers": 5,
+      "capacity": 8,
+      "repetition": 2,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 25.244085,
+      "successfulTasksPerSecond": 396.13240091688806
+    },
+    {
+      "runId": "final-1797098766491-horizontal-3-1-8",
+      "workers": 1,
+      "capacity": 8,
+      "repetition": 3,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 109.736356,
+      "successfulTasksPerSecond": 91.12750199213832
+    },
+    {
+      "runId": "final-1797098766491-horizontal-3-2-8",
+      "workers": 2,
+      "capacity": 8,
+      "repetition": 3,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 55.933467,
+      "successfulTasksPerSecond": 178.78383973587762
+    },
+    {
+      "runId": "final-1797098766491-horizontal-3-3-8",
+      "workers": 3,
+      "capacity": 8,
+      "repetition": 3,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 40.557581,
+      "successfulTasksPerSecond": 246.56302850014652
+    },
+    {
+      "runId": "final-1797098766491-horizontal-3-5-8",
+      "workers": 5,
+      "capacity": 8,
+      "repetition": 3,
+      "succeeded": 10000,
+      "effects": 10000,
+      "missing": 0,
+      "mismatches": 0,
+      "historyErrors": 0,
+      "processingSeconds": 26.989579,
+      "successfulTasksPerSecond": 370.5133748103296
+    }
+  ],
+  "latency": [
+    {
+      "runId": "final-1797099194349-latency-1-50",
+      "pollMs": 50,
+      "repetition": 1,
+      "offeredRate": 50,
+      "succeeded": 5000,
+      "effects": 5000,
+      "missing": 0,
+      "samples": 5000,
+      "early": 0,
+      "p50_ms": 35.0285,
+      "p95_ms": 65.9569,
+      "p99_ms": 75.43112000000004,
+      "max_ms": 201.337
+    },
+    {
+      "runId": "final-1797099194349-latency-1-5",
+      "pollMs": 5,
+      "repetition": 1,
+      "offeredRate": 50,
+      "succeeded": 5001,
+      "effects": 5001,
+      "missing": 0,
+      "samples": 5001,
+      "early": 0,
+      "p50_ms": 11.729,
+      "p95_ms": 32.139,
+      "p99_ms": 145.875,
+      "max_ms": 389.524
+    },
+    {
+      "runId": "final-1797099825421-latency-2-50",
+      "pollMs": 50,
+      "repetition": 2,
+      "offeredRate": 50,
+      "succeeded": 5000,
+      "effects": 5000,
+      "missing": 0,
+      "samples": 5000,
+      "early": 0,
+      "p50_ms": 35.587,
+      "p95_ms": 64.4565,
+      "p99_ms": 74.30800000000004,
+      "max_ms": 127.675
+    },
+    {
+      "runId": "final-1797099825421-latency-2-5",
+      "pollMs": 5,
+      "repetition": 2,
+      "offeredRate": 50,
+      "succeeded": 5000,
+      "effects": 5000,
+      "missing": 0,
+      "samples": 5000,
+      "early": 0,
+      "p50_ms": 11.437999999999999,
+      "p95_ms": 22.41805,
+      "p99_ms": 78.53067000000013,
+      "max_ms": 269.887
+    },
+    {
+      "runId": "final-1797099825421-latency-3-50",
+      "pollMs": 50,
+      "repetition": 3,
+      "offeredRate": 50,
+      "succeeded": 5000,
+      "effects": 5000,
+      "missing": 0,
+      "samples": 5000,
+      "early": 0,
+      "p50_ms": 37.313,
+      "p95_ms": 73.03785000000002,
+      "p99_ms": 244.64704000000071,
+      "max_ms": 435.912
+    },
+    {
+      "runId": "final-1797099825421-latency-3-5",
+      "pollMs": 5,
+      "repetition": 3,
+      "offeredRate": 50,
+      "succeeded": 5000,
+      "effects": 5000,
+      "missing": 0,
+      "samples": 5000,
+      "early": 0,
+      "p50_ms": 11.634,
+      "p95_ms": 25.97270000000001,
+      "p99_ms": 134.80357000000035,
+      "max_ms": 449.843
+    }
+  ],
+  "recovery": {
+    "crashes": 20,
+    "tasks": 160,
+    "reassignment": {
+      "samples": 160,
+      "p50Seconds": 2.5390495,
+      "p95Seconds": 2.9902191499999997,
+      "maxSeconds": 3.001331
+    },
+    "completion": {
+      "samples": 160,
+      "p50Seconds": 2.700425,
+      "p95Seconds": 3.265789349999987,
+      "maxSeconds": 5.4296
+    },
+    "leaseExpiryToReassignment": {
+      "samples": 160,
+      "p50Seconds": 0.1235,
+      "p95Seconds": 0.19134999999999955,
+      "maxSeconds": 0.219
+    },
+    "staleWorker": {
+      "runId": "final-1797007237481-recovery-stale",
+      "suspendedAt": "2026-12-11T16:48:51.206Z",
+      "rejectedCompletions": 8,
+      "acceptedStaleWrites": 0,
+      "unchangedNewGeneration": true
+    },
+    "events": [
+      {
+        "eventId": 0,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:41:36.703Z",
+        "exitObservedAt": "2026-12-11T16:41:36.807Z",
+        "peersReadyAt": "2026-12-11T16:41:35.313Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.528904,
+          2.528141,
+          2.529661,
+          2.530041,
+          2.529784,
+          2.530127,
+          2.529957,
+          2.529873
+        ]
+      },
+      {
+        "eventId": 1,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:42:06.892Z",
+        "exitObservedAt": "2026-12-11T16:42:06.994Z",
+        "peersReadyAt": "2026-12-11T16:42:06.742Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.959042,
+          2.959984,
+          2.959848,
+          2.959893,
+          2.958899,
+          2.960019,
+          2.959948,
+          2.960053
+        ]
+      },
+      {
+        "eventId": 2,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:42:29.176Z",
+        "exitObservedAt": "2026-12-11T16:42:29.290Z",
+        "peersReadyAt": "2026-12-11T16:42:29.008Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.60977,
+          2.612022,
+          2.611812,
+          2.611896,
+          2.612133,
+          2.609733,
+          2.611961,
+          2.612244
+        ]
+      },
+      {
+        "eventId": 3,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:42:52.575Z",
+        "exitObservedAt": "2026-12-11T16:42:52.684Z",
+        "peersReadyAt": "2026-12-11T16:42:52.400Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.817096,
+          2.817466,
+          2.817206,
+          2.815611,
+          2.817395,
+          2.815602,
+          2.81734,
+          2.817283
+        ]
+      },
+      {
+        "eventId": 4,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:43:13.493Z",
+        "exitObservedAt": "2026-12-11T16:43:13.608Z",
+        "peersReadyAt": "2026-12-11T16:43:13.350Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.402797,
+          2.40694,
+          2.408181,
+          2.402925,
+          2.406713,
+          2.407509,
+          2.407722,
+          2.407992
+        ]
+      },
+      {
+        "eventId": 5,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:43:33.280Z",
+        "exitObservedAt": "2026-12-11T16:43:33.395Z",
+        "peersReadyAt": "2026-12-11T16:43:33.113Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.328211,
+          2.326718,
+          2.328365,
+          2.328609,
+          2.328534,
+          2.326676,
+          2.32867,
+          2.328455
+        ]
+      },
+      {
+        "eventId": 6,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:43:54.471Z",
+        "exitObservedAt": "2026-12-11T16:43:54.587Z",
+        "peersReadyAt": "2026-12-11T16:43:54.277Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.989406,
+          2.98971,
+          2.988227,
+          2.988201,
+          2.989575,
+          2.989665,
+          2.989621,
+          2.989525
+        ]
+      },
+      {
+        "eventId": 7,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:44:16.037Z",
+        "exitObservedAt": "2026-12-11T16:44:16.138Z",
+        "peersReadyAt": "2026-12-11T16:44:15.874Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.598895,
+          2.597933,
+          2.59895,
+          2.599096,
+          2.597858,
+          2.599048,
+          2.599136,
+          2.599201
+        ]
+      },
+      {
+        "eventId": 8,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:44:36.214Z",
+        "exitObservedAt": "2026-12-11T16:44:36.329Z",
+        "peersReadyAt": "2026-12-11T16:44:36.062Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.106904,
+          2.107038,
+          2.10589,
+          2.107161,
+          2.107077,
+          2.107117,
+          2.106958,
+          2.106016
+        ]
+      },
+      {
+        "eventId": 9,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:44:56.522Z",
+        "exitObservedAt": "2026-12-11T16:44:56.624Z",
+        "peersReadyAt": "2026-12-11T16:44:56.378Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.37195,
+          2.371953,
+          2.372837,
+          2.372883,
+          2.372931,
+          2.372966,
+          2.373001,
+          2.373036
+        ]
+      },
+      {
+        "eventId": 10,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:45:16.863Z",
+        "exitObservedAt": "2026-12-11T16:45:16.967Z",
+        "peersReadyAt": "2026-12-11T16:45:16.703Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.978128,
+          2.978394,
+          2.979823,
+          2.97958,
+          2.979737,
+          2.979779,
+          2.97969,
+          2.979641
+        ]
+      },
+      {
+        "eventId": 11,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:45:38.918Z",
+        "exitObservedAt": "2026-12-11T16:45:39.030Z",
+        "peersReadyAt": "2026-12-11T16:45:38.741Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.464912,
+          2.467854,
+          2.466655,
+          2.465449,
+          2.466874,
+          2.466721,
+          2.466779,
+          2.466909
+        ]
+      },
+      {
+        "eventId": 12,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:45:58.542Z",
+        "exitObservedAt": "2026-12-11T16:45:58.648Z",
+        "peersReadyAt": "2026-12-11T16:45:58.393Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.769516,
+          2.770832,
+          2.769538,
+          2.770885,
+          2.770926,
+          2.771,
+          2.770966,
+          2.771033
+        ]
+      },
+      {
+        "eventId": 13,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:46:19.749Z",
+        "exitObservedAt": "2026-12-11T16:46:19.855Z",
+        "peersReadyAt": "2026-12-11T16:46:19.579Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.547972,
+          2.548049,
+          2.549109,
+          2.548975,
+          2.54906,
+          2.549239,
+          2.549189,
+          2.549151
+        ]
+      },
+      {
+        "eventId": 14,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:46:40.455Z",
+        "exitObservedAt": "2026-12-11T16:46:40.564Z",
+        "peersReadyAt": "2026-12-11T16:46:40.300Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.164396,
+          2.16445,
+          2.165202,
+          2.165244,
+          2.165282,
+          2.165318,
+          2.165356,
+          2.16542
+        ]
+      },
+      {
+        "eventId": 15,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:47:01.822Z",
+        "exitObservedAt": "2026-12-11T16:47:01.928Z",
+        "peersReadyAt": "2026-12-11T16:47:01.692Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.458545,
+          2.459316,
+          2.459688,
+          2.459815,
+          2.459866,
+          2.460109,
+          2.460162,
+          2.460202
+        ]
+      },
+      {
+        "eventId": 16,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:47:22.843Z",
+        "exitObservedAt": "2026-12-11T16:47:22.947Z",
+        "peersReadyAt": "2026-12-11T16:47:22.685Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.418939,
+          2.419021,
+          2.420238,
+          2.42029,
+          2.420347,
+          2.420386,
+          2.420427,
+          2.420482
+        ]
+      },
+      {
+        "eventId": 17,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:47:44.914Z",
+        "exitObservedAt": "2026-12-11T16:47:45.018Z",
+        "peersReadyAt": "2026-12-11T16:47:44.788Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.791246,
+          2.791469,
+          2.795379,
+          2.795656,
+          2.795851,
+          2.796037,
+          2.796388,
+          2.796574
+        ]
+      },
+      {
+        "eventId": 18,
+        "point": "before-send",
+        "failureAt": "2026-12-11T16:48:05.870Z",
+        "exitObservedAt": "2026-12-11T16:48:05.977Z",
+        "peersReadyAt": "2026-12-11T16:48:05.746Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.323126,
+          2.323179,
+          2.324281,
+          2.324426,
+          2.324355,
+          2.324487,
+          2.324543,
+          2.324587
+        ]
+      },
+      {
+        "eventId": 19,
+        "point": "after-success",
+        "failureAt": "2026-12-11T16:48:27.600Z",
+        "exitObservedAt": "2026-12-11T16:48:27.705Z",
+        "peersReadyAt": "2026-12-11T16:48:27.457Z",
+        "recovered": 8,
+        "reassignmentSeconds": [
+          2.999893,
+          2.999946,
+          3.001041,
+          3.00113,
+          3.001213,
+          3.001252,
+          3.001289,
+          3.001331
+        ]
+      }
+    ]
+  },
+  "failureWorkload": {
+    "experiment": "ongoing-workload-failures",
+    "crashEvents": 3,
+    "receiverDelayMs": 50,
+    "runId": "final-1797100274714-delivery-workload",
+    "intended": 10000,
+    "accepted": 10000,
+    "succeeded": 10000,
+    "failed": 0,
+    "unfinished": 0,
+    "effects": 10000,
+    "mismatches": 0,
+    "created": 10000,
+    "duplicates": 19,
+    "transient_failures": 0,
+    "missing": 0,
+    "latency": {
+      "samples": 10000,
+      "early": 0,
+      "p50_ms": 25006.043,
+      "p95_ms": 36064.919700000006,
+      "p99_ms": 36853.74932,
+      "max_ms": 37031.374
+    },
+    "processingSeconds": 57.799085,
+    "successfulTasksPerSecond": 173.013119498345,
+    "early_attempts": 0,
+    "unstarted_attempts": 1,
+    "historyErrors": 0,
+    "abandonedTasks": 22,
+    "reassignment": {
+      "samples": 22,
+      "p50Seconds": 27.162583499999997,
+      "p95Seconds": 37.650495899999996,
+      "maxSeconds": 37.650662
+    }
+  },
+  "caveats": [
+    "Independent JVMs on one Windows host with one PostgreSQL server; not multi-host or database-HA evidence.",
+    "Horizontal: 10,000 tasks/configuration, three repetitions, 50ms receiver delay; completed runs preserved across date-separated checkpoints.",
+    "Latency: 50/s and 2s future lead. One boundary iteration produced 5,001 tasks; all were reconciled. Later runs cap at 5,000.",
+    "One latency run with four k6 dropped iterations was excluded. Remaining runs used 100 preallocated clients instead of 20 at the same offered rate.",
+    "Recovery P95 uses 160 task observations clustered within 20 crashes, with two healthy peers and free capacity. Saturated-workload recovery is reported separately.",
+    "Crash time precedes the termination request and is bracketed by observed exit; it is not the previous attempt start time.",
+    "The full vertical sweep and isolated index study were not completed. OS SIGTERM drain and Compose deployment remain unverified."
+  ]
+}

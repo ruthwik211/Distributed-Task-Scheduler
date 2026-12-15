@@ -1,0 +1,31 @@
+**/target/
+.env
+.env.*
+!.env.example
+.tools/
+.local/
+*.log
+.dist/
+.m2/
+.idea/
+.vscode/
+*.class
+*.jar
+*.zip
+Screenshot*.png
+
+# Keep generated runs local; publish the compact verified evidence only.
+/benchmarks/results/*
+!/benchmarks/results/verified-summary.json
+/benchmarks/local-experiments.mjs
+/scripts/verify-local.ps1
+
+# Working notes and superseded reports are retained locally.
+/docs/benchmark-methodology.md
+/docs/benchmark-results.md
+/docs/final-experiments.md
+/docs/final-implementation-report.md
+/docs/implementation-report.md
+/docs/report-analysis.md
+/docs/review-remediation.md
+/docs/test-matrix.md

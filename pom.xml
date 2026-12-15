@@ -1,0 +1,21 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.5.15</version>
+    <relativePath />
+  </parent>
+  <groupId>com.ruthwik</groupId>
+  <artifactId>distributed-task-scheduler</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <properties>
+    <java.version>21</java.version>
+  </properties>
+  <modules>
+    <module>common</module>
+    <module>scheduler</module>
+    <module>receiver</module>
+  </modules>
+</project>

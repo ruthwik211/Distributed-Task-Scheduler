@@ -1,0 +1,28 @@
+x-environment: &environment
+  DB_HOST: ${DB_HOST:?Set verified container-reachable DB_HOST}
+  DB_PORT: ${DB_PORT:-5432}
+  DB_NAME: ${DB_NAME:?Set dedicated DB_NAME}
+  DB_USERNAME: ${DB_USERNAME:?Set DB_USERNAME}
+  DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+  SERVER_ADDRESS: 0.0.0.0
+services:
+  api:
+    build: {context: ., target: scheduler}
+    environment:
+      <<: *environment
+      SPRING_PROFILES_ACTIVE: api
+    ports: ["127.0.0.1:8080:8080"]
+    stop_grace_period: 30s
+  receiver:
+    build: {context: ., target: receiver}
+    environment: *environment
+    ports: ["127.0.0.1:8081:8081"]
+    stop_grace_period: 30s
+  worker:
+    build: {context: ., target: scheduler}
+    environment:
+      <<: *environment
+      SPRING_PROFILES_ACTIVE: worker
+      SCHEDULER_DELIVERY_RECEIVER_URL: http://receiver:8081/internal/notifications
+    stop_grace_period: 30s
+    profiles: ["workers"]
